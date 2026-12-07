@@ -32,6 +32,7 @@ To become an Analyst by developing strong skills in:
 - Excel Practice
 - SQL Practice
 - Python Practice
+- Power BI Dashboard practice
 - Assignments
 - Mini Projects
 - Portfolio Projects
